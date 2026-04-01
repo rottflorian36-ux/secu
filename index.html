@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CHANVRE VERT CBC | Club Priv&eacute;</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Rajdhani:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- HEADER / NAV -->
+    <header class="header">
+        <div class="header-inner">
+            <div class="logo">
+                <div class="logo-icon">
+                    <svg viewBox="0 0 60 60" width="45" height="45">
+                        <circle cx="30" cy="30" r="28" fill="none" stroke="var(--cyan)" stroke-width="2"/>
+                        <text x="30" y="37" text-anchor="middle" fill="var(--cyan)" font-family="Orbitron" font-size="22" font-weight="700">S</text>
+                    </svg>
+                </div>
+                <span class="logo-text">CHANVRE VERT</span>
+            </div>
+            <nav class="nav">
+                <a href="#hero" class="nav-link active" data-section="hero">Accueil</a>
+                <a href="#fleurs" class="nav-link" data-category="fleurs-cbc">Fleurs CBC</a>
+                <a href="#resines" class="nav-link" data-category="resines-cbc">R&eacute;sines CBC</a>
+                <a href="#vapes" class="nav-link" data-category="vapes-cbc">Vapes CBC</a>
+                <a href="#prerolls" class="nav-link" data-category="prerolls-cbc">Pre-rolls</a>
+                <a href="#muscimol" class="nav-link" data-category="muscimol">Muscimol</a>
+                <a href="#edibles" class="nav-link" data-category="edibles-thc">Edibles THC</a>
+            </nav>
+            <div class="header-actions">
+                <button class="icon-btn" id="searchBtn" aria-label="Rechercher">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+                </button>
+                <button class="icon-btn" id="userBtn" aria-label="Compte">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+                </button>
+                <button class="icon-btn cart-btn" id="cartBtn" aria-label="Panier">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+                    <span class="cart-count" id="cartCount">0</span>
+                </button>
+            </div>
+            <button class="hamburger" id="hamburger" aria-label="Menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="hero">
+        <div class="hero-glow"></div>
+        <div class="hero-ring"></div>
+        <div class="hero-content">
+            <div class="hero-badge">CLUB PRIV&Eacute;</div>
+            <h1 class="hero-title">Z&Eacute;RO<span class="dot">&bull;</span>3</h1>
+            <p class="hero-subtitle">ACC&Egrave;S LIMIT&Eacute;. MEMBRES UNIQUEMENT. AUTHENTIFICATION REQUISE.</p>
+            <div class="hero-molecule">
+                <div class="molecule-label left">CBC<br><span>PURET&Eacute; : 99.98%</span></div>
+                <div class="molecule-visual">
+                    <!-- Stylized molecule SVG -->
+                    <svg viewBox="0 0 300 200" class="molecule-svg">
+                        <defs>
+                            <filter id="glow">
+                                <feGaussianBlur stdDeviation="3" result="coloredBlur"/>
+                                <feMerge><feMergeNode in="coloredBlur"/><feMergeNode in="SourceGraphic"/></feMerge>
+                            </filter>
+                        </defs>
+                        <!-- Hexagon ring 1 -->
+                        <polygon points="100,40 130,55 130,85 100,100 70,85 70,55" fill="none" stroke="var(--cyan)" stroke-width="1.5" filter="url(#glow)"/>
+                        <!-- Hexagon ring 2 -->
+                        <polygon points="130,85 160,70 190,85 190,115 160,130 130,115" fill="none" stroke="var(--cyan)" stroke-width="1.5" filter="url(#glow)"/>
+                        <!-- Bonds -->
+                        <line x1="190" y1="85" x2="220" y2="70" stroke="var(--cyan)" stroke-width="1.5" filter="url(#glow)"/>
+                        <line x1="220" y1="70" x2="250" y2="80" stroke="var(--cyan)" stroke-width="1.5" filter="url(#glow)"/>
+                        <line x1="70" y1="55" x2="45" y2="70" stroke="var(--cyan)" stroke-width="1.5" filter="url(#glow)"/>
+                        <line x1="70" y1="85" x2="45" y2="100" stroke="var(--cyan)" stroke-width="1.5" filter="url(#glow)"/>
+                        <line x1="100" y1="100" x2="100" y2="130" stroke="var(--cyan)" stroke-width="1.5" filter="url(#glow)"/>
+                        <line x1="160" y1="130" x2="160" y2="160" stroke="var(--cyan)" stroke-width="1.5" filter="url(#glow)"/>
+                        <!-- OH group -->
+                        <text x="225" y="60" fill="var(--cyan)" font-size="12" font-family="Rajdhani" filter="url(#glow)">OH</text>
+                        <!-- H labels -->
+                        <text x="35" y="65" fill="var(--cyan-dim)" font-size="10" font-family="Rajdhani">H</text>
+                        <text x="35" y="110" fill="var(--cyan-dim)" font-size="10" font-family="Rajdhani">H&#x2083;C</text>
+                        <text x="90" y="145" fill="var(--cyan-dim)" font-size="10" font-family="Rajdhani">H&#x2083;C</text>
+                        <!-- Dots at vertices -->
+                        <circle cx="100" cy="40" r="2" fill="var(--cyan)"/>
+                        <circle cx="130" cy="55" r="2" fill="var(--cyan)"/>
+                        <circle cx="130" cy="85" r="2" fill="var(--cyan)"/>
+                        <circle cx="100" cy="100" r="2" fill="var(--cyan)"/>
+                        <circle cx="70" cy="85" r="2" fill="var(--cyan)"/>
+                        <circle cx="70" cy="55" r="2" fill="var(--cyan)"/>
+                        <circle cx="190" cy="85" r="2" fill="var(--cyan)"/>
+                        <circle cx="160" cy="130" r="2" fill="var(--cyan)"/>
+                    </svg>
+                </div>
+                <div class="molecule-label right">TERP&Egrave;NES DE<br><span>PR&Eacute;CISION</span></div>
+            </div>
+            <a href="#catalogue" class="hero-cta">DEMANDER L'ACC&Egrave;S AU CLUB</a>
+        </div>
+        <!-- Floating product boxes -->
+        <div class="hero-products-preview">
+            <div class="preview-box"></div>
+            <div class="preview-box"></div>
+            <div class="preview-box"></div>
+        </div>
+        <div class="hero-globe">
+            <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="var(--cyan-dim)" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+        </div>
+    </section>
+
+    <!-- STATS BAR -->
+    <section class="stats-bar">
+        <div class="stat">
+            <span class="stat-number">51+</span>
+            <span class="stat-label">Produits</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+            <span class="stat-number">99.98%</span>
+            <span class="stat-label">Puret&eacute;</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+            <span class="stat-number">6</span>
+            <span class="stat-label">Cat&eacute;gories</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+            <span class="stat-number">24/7</span>
+            <span class="stat-label">Disponible</span>
+        </div>
+    </section>
+
+    <!-- CATALOGUE -->
+    <section class="catalogue" id="catalogue">
+        <div class="section-header">
+            <h2 class="section-title">CATALOGUE</h2>
+            <p class="section-sub">S&eacute;lection premium de cannabino&iuml;des et produits innovants</p>
+        </div>
+
+        <!-- Category Filter -->
+        <div class="category-filters">
+            <button class="filter-btn active" data-filter="all">Tous</button>
+            <button class="filter-btn" data-filter="fleurs-cbc">Fleurs CBC</button>
+            <button class="filter-btn" data-filter="resines-cbc">R&eacute;sines CBC</button>
+            <button class="filter-btn" data-filter="vapes-cbc">Vapes CBC</button>
+            <button class="filter-btn" data-filter="prerolls-cbc">Pre-rolls CBC</button>
+            <button class="filter-btn" data-filter="muscimol">Muscimol</button>
+            <button class="filter-btn" data-filter="edibles-thc">Edibles THC</button>
+        </div>
+
+        <!-- Products Grid -->
+        <div class="products-grid" id="productsGrid">
+            <!-- Products will be injected by JS -->
+        </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section class="about-section" id="about">
+        <div class="about-inner">
+            <div class="about-text">
+                <h2 class="section-title">POURQUOI CHANVRE VERT ?</h2>
+                <div class="about-features">
+                    <div class="about-feature">
+                        <div class="feature-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--cyan)" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                        </div>
+                        <div>
+                            <h3>Qualit&eacute; Certifi&eacute;e</h3>
+                            <p>Chaque lot est analys&eacute; en laboratoire ind&eacute;pendant. Certificats d'analyse disponibles.</p>
+                        </div>
+                    </div>
+                    <div class="about-feature">
+                        <div class="feature-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--cyan)" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+                        </div>
+                        <div>
+                            <h3>Extraction Premium</h3>
+                            <p>Proc&eacute;d&eacute;s d'extraction de pointe pour une puret&eacute; maximale.</p>
+                        </div>
+                    </div>
+                    <div class="about-feature">
+                        <div class="feature-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--cyan)" stroke-width="2"><path d="M5 12h14"/><path d="M12 5v14"/><circle cx="12" cy="12" r="10"/></svg>
+                        </div>
+                        <div>
+                            <h3>Livraison Express</h3>
+                            <p>Exp&eacute;dition discr&egrave;te sous 24h. Emballage neutre et s&eacute;curis&eacute;.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-inner">
+            <div class="footer-col">
+                <div class="logo">
+                    <div class="logo-icon">
+                        <svg viewBox="0 0 60 60" width="35" height="35">
+                            <circle cx="30" cy="30" r="28" fill="none" stroke="var(--cyan)" stroke-width="2"/>
+                            <text x="30" y="37" text-anchor="middle" fill="var(--cyan)" font-family="Orbitron" font-size="22" font-weight="700">S</text>
+                        </svg>
+                    </div>
+                    <span class="logo-text">CHANVRE VERT</span>
+                </div>
+                <p class="footer-desc">Club priv&eacute; de cannabino&iuml;des premium. Acc&egrave;s r&eacute;serv&eacute; aux membres authentifi&eacute;s.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Cat&eacute;gories</h4>
+                <a href="#" data-filter="fleurs-cbc">Fleurs CBC</a>
+                <a href="#" data-filter="resines-cbc">R&eacute;sines CBC</a>
+                <a href="#" data-filter="vapes-cbc">Vapes CBC</a>
+                <a href="#" data-filter="prerolls-cbc">Pre-rolls CBC</a>
+                <a href="#" data-filter="muscimol">Muscimol</a>
+                <a href="#" data-filter="edibles-thc">Edibles THC</a>
+            </div>
+            <div class="footer-col">
+                <h4>Informations</h4>
+                <a href="#">Mentions l&eacute;gales</a>
+                <a href="#">CGV</a>
+                <a href="#">Politique de confidentialit&eacute;</a>
+                <a href="#">Contact</a>
+            </div>
+            <div class="footer-col">
+                <h4>Contact</h4>
+                <p>contact@chanvre-vert.com</p>
+                <p>Acc&egrave;s membres uniquement</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Chanvre Vert CBC &mdash; Tous droits r&eacute;serv&eacute;s</p>
+        </div>
+    </footer>
+
+    <!-- SEARCH MODAL -->
+    <div class="modal-overlay" id="searchModal">
+        <div class="modal-content search-modal">
+            <button class="modal-close" id="searchClose">&times;</button>
+            <h3>Rechercher</h3>
+            <input type="text" id="searchInput" placeholder="Rechercher un produit..." autocomplete="off">
+            <div class="search-results" id="searchResults"></div>
+        </div>
+    </div>
+
+    <!-- PRODUCT MODAL -->
+    <div class="modal-overlay" id="productModal">
+        <div class="modal-content product-modal">
+            <button class="modal-close" id="productClose">&times;</button>
+            <div class="product-modal-inner" id="productModalInner">
+                <!-- Filled by JS -->
+            </div>
+        </div>
+    </div>
+
+    <script src="products.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
